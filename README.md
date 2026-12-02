@@ -114,6 +114,19 @@ Diagramme oder Elemente.
 Die Ansicht läuft wie v1.9 auch auf alten iPads (iOS 9.3+) und auf dem
 iPhone (Kacheln zweispaltig).
 
+### Als Web-App auf iPad/iPhone
+
+In Safari die Dashboard-Adresse öffnen, auf **Teilen** tippen und
+**„Zum Home-Bildschirm“** wählen. Das Dashboard bekommt dort ein eigenes
+Symbol <img src="docs/app-icon.png" width="40" align="absmiddle" alt="App-Symbol">
+und als Namen den Titel aus den Einstellungen; es startet danach ohne
+Safari-Leisten im Vollbild. Android/Chrome („Zum Startbildschirm
+hinzufügen“) nutzt dasselbe Symbol.
+
+> Wurde die Seite schon vor v2.4.0 auf dem Home-Bildschirm abgelegt,
+> das alte Symbol entfernen und neu hinzufügen – iOS übernimmt das Symbol
+> nur beim Hinzufügen.
+
 ## 3. Diagramme
 
 Ein Diagramm kann jederzeit nachträglich bearbeitet werden:

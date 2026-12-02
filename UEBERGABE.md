@@ -70,6 +70,21 @@ Eine Datei `app.py`, Aufbau von oben nach unten:
 
 ## Versionshistorie
 
+### v2.4.0
+- **App-Symbol** für „Zum Home-Bildschirm“: `apple-touch-icon` (180 px,
+  ohne Transparenz, auch unter `/apple-touch-icon-precomposed.png`),
+  Web-Manifest `/manifest.webmanifest` (192/512 px, `display: standalone`),
+  Favicon (`/favicon.ico`, `/favicon-32.png`). Die Bilder stecken als
+  Base64 in `app.py` (`_ICONS`) – keine Zusatzdateien für exe/Brume 2 nötig.
+  Vorlage: `docs/app-icon.svg` (1024 px; neu rendern und die Base64-Blöcke
+  ersetzen, falls das Symbol geändert werden soll).
+- Titel aus den Einstellungen wird serverseitig in `<title>` und
+  `apple-mobile-web-app-title` eingesetzt (Platzhalter `__APP_TITLE__`)
+  und steht damit beim Speichern als Web-App als Name unter dem Symbol.
+- Web-App-Modus: Klasse `standalone` am `<html>`, Kopfzeile rutscht um
+  `env(safe-area-inset-top)` nach unten (Fallback 20 px für alte iOS),
+  damit sie nicht unter der durchsichtigen Statusleiste liegt.
+
 ### v2.3.0
 - Zeitraum **72 h** in der Ansicht, als fester Diagramm-Zeitraum und als
   Standard-Zeitraum (`RANGE_CHOICES_H`, `MAX_RANGE_H = 72`). Der Verlauf

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171b21"/><stop offset="1" stop-color="#0a0c0f"/></linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.7"><stop offset="0" stop-color="#ff9142" stop-opacity="0.22"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity="0.26"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient>
+    <filter id="dotglow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <g stroke="#242a33" stroke-width="8">
+    <line x1="150" y1="300" x2="874" y2="300"/><line x1="150" y1="480" x2="874" y2="480"/>
+    <line x1="150" y1="660" x2="874" y2="660"/><line x1="150" y1="840" x2="874" y2="840"/>
+  </g>
+  <path d="M150 700 C 230 690, 260 560, 340 560 S 450 690, 530 620 S 640 380, 720 400 S 820 300, 860 270 L 860 840 L 150 840 Z" fill="url(#area)"/>
+  <path d="M150 600 C 250 610, 300 720, 400 700 S 560 520, 650 560 S 790 640, 860 560" fill="none" stroke="#4aa3ff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <path d="M150 700 C 230 690, 260 560, 340 560 S 450 690, 530 620 S 640 380, 720 400 S 820 300, 860 270" fill="none" stroke="#ff9142" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="860" cy="270" r="52" fill="#3ddc97" filter="url(#dotglow)" opacity="0.9"/>
+  <circle cx="860" cy="270" r="40" fill="#3ddc97"/>
+  <circle cx="860" cy="270" r="16" fill="#0a0c0f" opacity="0.35"/>
+</svg>
